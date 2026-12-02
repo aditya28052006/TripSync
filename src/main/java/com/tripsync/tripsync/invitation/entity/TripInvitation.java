@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
 @Getter
 @Setter
 @NoArgsConstructor
-@Table(name = "trip_invitations")
+@Table(name = "invitations")
 public class TripInvitation {
 
     @Id
@@ -41,6 +41,6 @@ public class TripInvitation {
     @Column(nullable = false,length = 20)
     private InvitationStatus status=InvitationStatus.PENDING;
 
-    @Column(name = "expired_at",nullable = false)
+    @Column(name = "expires_at",nullable = false)
     private LocalDateTime expiresAt;
 }
